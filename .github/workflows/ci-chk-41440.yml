@@ -1,5 +1,7 @@
 name: ci-chk-41440
 on:
+  push:
+    branches: [ci-chk-41440]
   workflow_dispatch:
 jobs:
   dump:
